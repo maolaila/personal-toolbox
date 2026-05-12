@@ -1,0 +1,41 @@
+{
+  "paths": {
+    "photos_dir": "C:\\personal-toolbox\\tools\\mercari-assistant\\photos",
+    "work_dir": "C:\\personal-toolbox\\tools\\mercari-assistant\\work",
+    "database": "C:\\personal-toolbox\\tools\\mercari-assistant\\work\\merukari.sqlite3"
+  },
+  "grouping": {
+    "max_gap_seconds": 180,
+    "min_photos_per_item": 1,
+    "max_photos_per_item": 10
+  },
+  "defaults": {
+    "seller_region": "東京都",
+    "shipping_payer": "送料込み(出品者負担)",
+    "shipping_method": "未定",
+    "shipping_days": "2~3日で発送",
+    "condition": "目立った傷や汚れなし",
+    "price_strategy": "sold_median_minus_200"
+  },
+  "ai": {
+    "mode": "manual_chatgpt",
+    "openai": {
+      "api_key": "PUT_OPENAI_API_KEY_HERE",
+      "model_vision": "gpt-5.4-mini",
+      "model_text": "gpt-5.4-mini"
+    },
+    "deepseek": {
+      "api_key": "PUT_DEEPSEEK_API_KEY_HERE",
+      "base_url": "https://api.deepseek.com",
+      "model": "deepseek-v4-flash"
+    }
+  },
+  "mercari": {
+    "sell_url": "https://jp.mercari.com/sell",
+    "search_url": "https://jp.mercari.com/search",
+    "listing_delay_seconds_min": 20,
+    "listing_delay_seconds_max": 60,
+    "daily_listing_limit": 50,
+    "submit_mode": "pause_before_submit"
+  }
+}
